@@ -1,56 +1,59 @@
 <div align="center">
 
-# **VvceMc**
-### <u>Official Website Archive — Unofficial VVCE Minecraft SMP</u>
+# ⛏️ **VvceMc — Official Website Archive** ⛏️
+### <u>**Unofficial VVCE Minecraft SMP • Final Chapter Closed**</u>
 
-[![Status](https://img.shields.io/badge/Status-Archived_%2F_Offline-ff4b4b?style=for-the-badge)](#)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=for-the-badge&logo=github)](https://mrhassaanx.github.io/VvceMc-Web/)
-[![Edition](https://img.shields.io/badge/Minecraft-Java_%26_Bedrock-5865F2?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Status-Chapter_Ended_%2F_Closed_Forever-dc2626?style=for-the-badge&logo=probot&logoColor=white)](#)
+[![Live Demo](https://img.shields.io/badge/Website_Demo-GitHub_Pages-16a34a?style=for-the-badge&logo=github&logoColor=white)](https://mrhassaanx.github.io/VvceMc-Web/)
+[![Platforms](https://img.shields.io/badge/Minecraft-Java_%26_Bedrock-2563eb?style=for-the-badge&logo=minecraft&logoColor=white)](#)
+[![Official Site](https://img.shields.io/badge/College-VVCE_Official-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=black)](https://vvce.ac.in/)
 
-*An unofficial community Survival Multiplayer (SMP) server created to connect students across Vidyavardhaka College of Engineering (VVCE).*
+**A student-built, unofficial Survival Multiplayer (SMP) hub created to connect students across [VVCE](https://vvce.ac.in/).**
 
-[**View Archived Website Demo ↗**](https://mrhassaanx.github.io/VvceMc-Web/)
+[**🌐 Explore Live Website Demo**](https://mrhassaanx.github.io/VvceMc-Web/) • [**🏛️ Official VVCE Website**](https://vvce.ac.in/)
 
 </div>
 
 ---
 
-## **📌 About The Project**
+## 📖 **About The Project**
 
-**VvceMc** started as an independent, student-run initiative built to bring together gamers and builders from our engineering college onto one shared survival world. 
+**VvceMc** was an <u>unofficial, student-created Minecraft SMP</u> built to connect people across the college through one shared survival world—trading, building, exploring, and hanging out outside class.
 
-While the Minecraft server and live services have officially been **shut down**, this repository remains preserved as an archive of the community hub. You can still explore how the site looked and functioned via the [**Live GitHub Pages Demo**](https://mrhassaanx.github.io/VvceMc-Web/).
+> 🛑 **Chapter Ended — No Return:** The SMP server and live website are **permanently shut down** and **will not be coming back in the future**. This repository and the [GitHub Pages demo](https://mrhassaanx.github.io/VvceMc-Web/) stay up strictly as a memory and archive of how the website looked.
 
----
-
-## **🌐 Legacy Server Details**
-
-> **⚠️ Note:** The game server is no longer active. The connection details below are kept strictly for archival purposes.
-
-| Platform | Connection Address | Port |
-| :--- | :--- | :--- |
-| **Java Edition** | `play.vvce.fun` | `25565` *(Default)* |
-| **Bedrock Edition** | `bedrock.vvce.fun` | `19132` |
+> 🎓 **Affiliation Note:** This project was an independent student initiative and is **not** officially affiliated with or endorsed by **Vidyavardhaka College of Engineering (VVCE)**. Visit the official college portal at **[https://vvce.ac.in/](https://vvce.ac.in/)**.
 
 ---
 
-## **✨ Website Highlights**
+## 🧭 **Legacy Server Coordinates (Archived)**
 
-* **Cross-Platform Onboarding:** Clear connection guides and one-click IP copy functionality for both Java and Bedrock players.
-* **Community Hub:** Built to centralize server rules, live status, and student community links in one clean interface.
-* **Responsive Design:** Lightweight, fast-loading layout accessible across desktop and mobile devices.
+Even though the gates are closed forever, here is how players used to join the server:
+
+| 🎮 **Edition** | 🌍 **Server Address** | 🔌 **Port** | 📡 **Status** |
+| :--- | :--- | :--- | :--- |
+| ⚔️ **Java Edition** | `play.vvce.fun` | `25565` *(Default)* | 🔴 **Offline Forever** |
+| 📱 **Bedrock Edition** | `bedrock.vvce.fun` | `19132` | 🔴 **Offline Forever** |
 
 ---
 
-## **🚀 Running Locally**
+## ✨ **What The Website Featured**
 
-If you want to inspect or run the static files on your machine:
+* 🎯 **Instant Server Info:** Clean display of Java and Bedrock addresses and ports so students could jump in fast.
+* 🏛️ **Student Community Vibe:** Designed around an engineering college SMP identity to bring classmates and gamers together.
+* 🖥️ **Static Web Showcase:** Built cleanly so anyone can still preview the look and layout via the [live demo](https://mrhassaanx.github.io/VvceMc-Web/).
+
+---
+
+## 🛠️ **Inspect The Archive Locally**
+
+Want to open the archived web files straight on your own machine?
 
 ```bash
-# Clone the repository
+# 1️⃣ Clone the repository
 git clone [https://github.com/MrHassaanX/VvceMc-Web.git](https://github.com/MrHassaanX/VvceMc-Web.git)
 
-# Navigate into the project directory
+# 2️⃣ Enter the project folder
 cd VvceMc-Web
 
-# Open index.html in your preferred browser
+# 3️⃣ Open index.html in any web browser
